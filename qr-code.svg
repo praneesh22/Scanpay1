@@ -1,0 +1,85 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- White background -->
+  <rect width="200" height="200" fill="white"/>
+  
+  <!-- New QR Code pattern with different design -->
+  <!-- Top-left position marker -->
+  <rect x="20" y="20" width="40" height="40" fill="black"/>
+  <rect x="30" y="30" width="20" height="20" fill="white"/>
+  <rect x="35" y="35" width="10" height="10" fill="black"/>
+  
+  <!-- Top-right position marker -->
+  <rect x="140" y="20" width="40" height="40" fill="black"/>
+  <rect x="150" y="30" width="20" height="20" fill="white"/>
+  <rect x="155" y="35" width="10" height="10" fill="black"/>
+  
+  <!-- Bottom-left position marker -->
+  <rect x="20" y="140" width="40" height="40" fill="black"/>
+  <rect x="30" y="150" width="20" height="20" fill="white"/>
+  <rect x="35" y="155" width="10" height="10" fill="black"/>
+  
+  <!-- New data pattern - more complex and different -->
+  <rect x="70" y="20" width="10" height="10" fill="black"/>
+  <rect x="80" y="20" width="10" height="10" fill="black"/>
+  <rect x="100" y="20" width="10" height="10" fill="black"/>
+  <rect x="110" y="30" width="10" height="10" fill="black"/>
+  <rect x="90" y="40" width="10" height="10" fill="black"/>
+  <rect x="110" y="40" width="10" height="10" fill="black"/>
+  <rect x="120" y="40" width="10" height="10" fill="black"/>
+  
+  <rect x="20" y="80" width="10" height="10" fill="black"/>
+  <rect x="30" y="90" width="10" height="10" fill="black"/>
+  <rect x="50" y="70" width="10" height="10" fill="black"/>
+  <rect x="60" y="80" width="10" height="10" fill="black"/>
+  <rect x="80" y="70" width="10" height="10" fill="black"/>
+  <rect x="90" y="80" width="10" height="10" fill="black"/>
+  <rect x="100" y="70" width="10" height="10" fill="black"/>
+  <rect x="110" y="80" width="10" height="10" fill="black"/>
+  <rect x="120" y="90" width="10" height="10" fill="black"/>
+  
+  <rect x="70" y="100" width="10" height="10" fill="black"/>
+  <rect x="80" y="100" width="10" height="10" fill="black"/>
+  <rect x="90" y="110" width="10" height="10" fill="black"/>
+  <rect x="100" y="100" width="10" height="10" fill="black"/>
+  <rect x="110" y="110" width="10" height="10" fill="black"/>
+  <rect x="120" y="100" width="10" height="10" fill="black"/>
+  
+  <rect x="140" y="60" width="10" height="10" fill="black"/>
+  <rect x="150" y="70" width="10" height="10" fill="black"/>
+  <rect x="160" y="60" width="10" height="10" fill="black"/>
+  <rect x="170" y="70" width="10" height="10" fill="black"/>
+  <rect x="140" y="80" width="10" height="10" fill="black"/>
+  <rect x="150" y="90" width="10" height="10" fill="black"/>
+  <rect x="160" y="80" width="10" height="10" fill="black"/>
+  <rect x="170" y="90" width="10" height="10" fill="black"/>
+  <rect x="140" y="100" width="10" height="10" fill="black"/>
+  
+  <rect x="70" y="130" width="10" height="10" fill="black"/>
+  <rect x="80" y="140" width="10" height="10" fill="black"/>
+  <rect x="90" y="130" width="10" height="10" fill="black"/>
+  <rect x="100" y="140" width="10" height="10" fill="black"/>
+  <rect x="110" y="130" width="10" height="10" fill="black"/>
+  <rect x="120" y="140" width="10" height="10" fill="black"/>
+  <rect x="130" y="150" width="10" height="10" fill="black"/>
+  
+  <rect x="140" y="120" width="10" height="10" fill="black"/>
+  <rect x="150" y="130" width="10" height="10" fill="black"/>
+  <rect x="160" y="120" width="10" height="10" fill="black"/>
+  <rect x="170" y="130" width="10" height="10" fill="black"/>
+  <rect x="140" y="140" width="10" height="10" fill="black"/>
+  <rect x="150" y="150" width="10" height="10" fill="black"/>
+  <rect x="160" y="140" width="10" height="10" fill="black"/>
+  <rect x="170" y="150" width="10" height="10" fill="black"/>
+  
+  <rect x="70" y="160" width="10" height="10" fill="black"/>
+  <rect x="80" y="170" width="10" height="10" fill="black"/>
+  <rect x="90" y="160" width="10" height="10" fill="black"/>
+  <rect x="100" y="170" width="10" height="10" fill="black"/>
+  <rect x="110" y="160" width="10" height="10" fill="black"/>
+  <rect x="120" y="170" width="10" height="10" fill="black"/>
+  <rect x="130" y="160" width="10" height="10" fill="black"/>
+  <rect x="140" y="170" width="10" height="10" fill="black"/>
+  <rect x="150" y="160" width="10" height="10" fill="black"/>
+  <rect x="160" y="170" width="10" height="10" fill="black"/>
+  <rect x="170" y="160" width="10" height="10" fill="black"/>
+</svg>

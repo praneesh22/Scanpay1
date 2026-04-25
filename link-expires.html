@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Expired - QuickScan QR Scanner</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .expires-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .expires-icon {
+            font-size: 6rem;
+            margin-bottom: 30px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .expires-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ffd93d, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        
+        .expires-message {
+            font-size: 1.3rem;
+            color: #e0e0e0;
+            margin-bottom: 15px;
+            max-width: 600px;
+        }
+        
+        .expires-description {
+            font-size: 1.1rem;
+            color: #a0a0a0;
+            margin-bottom: 40px;
+            max-width: 500px;
+            line-height: 1.6;
+        }
+        
+        .home-btn {
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            color: #000;
+            border: none;
+            padding: 18px 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 8px 20px rgba(255,107,107,0.3);
+        }
+        
+        .home-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .home-btn:hover:before {
+            left: 100%;
+        }
+        
+        .home-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(255,107,107,0.4);
+        }
+        
+        .lock-icon {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #ffd93d;
+        }
+        
+        .countdown {
+            font-size: 1.1rem;
+            color: #00ff88;
+            margin-top: 30px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        @media (max-width: 768px) {
+            .expires-title {
+                font-size: 2rem;
+            }
+            
+            .expires-message {
+                font-size: 1.1rem;
+            }
+            
+            .expires-description {
+                font-size: 1rem;
+            }
+            
+            .home-btn {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="expires-container">
+        <div class="lock-icon">🔒</div>
+        <div class="expires-icon">⏰</div>
+        <h1 class="expires-title">Link Expired</h1>
+        <p class="expires-message">This QR code link has expired</p>
+        <p class="expires-description">
+            The QR code you scanned was a one-time use link and has now expired. 
+            Access to this content is no longer available.
+        </p>
+        <a href="https://foolypay-website.netlify.app" class="home-btn">
+            Go to Home
+        </a>
+        <div class="countdown" id="countdown"></div>
+    </div>
+
+    <script>
+        // Prevent going back to previous page
+        history.pushState(null, null, location.href);
+        window.onpopstate = function () {
+            history.go(1);
+        };
+        
+        // Countdown timer (optional visual effect)
+        let seconds = 0;
+        setInterval(() => {
+            seconds++;
+            const hours = Math.floor(seconds / 3600);
+            const minutes = Math.floor((seconds % 3600) / 60);
+            const secs = seconds % 60;
+            document.getElementById('countdown').textContent = 
+                `Time elapsed: ${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }, 1000);
+        
+        // Disable right-click
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+        
+        // Disable keyboard shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'F5' || (e.ctrlKey && e.key === 'r') || (e.ctrlKey && e.key === 'R')) {
+                e.preventDefault();
+            }
+            if (e.key === 'Backspace') {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+</html>
