@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     prankFriendBtn.addEventListener('click', function() {
-        window.location.href = 'https://foolypay.com';
+        window.location.href = 'https://foolypay-website.vercel.app';
     });
 
     function startScanning() {
@@ -231,3 +231,4 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
+
